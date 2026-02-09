@@ -116,7 +116,7 @@ A comprehensive full-stack residential society management system that connects r
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/civora-nexus/FSD120-golu19102003.git
+git clone https://github.com/golu19102003/Society360-Smart-Society-Management-System.git
 cd FSD120-golu19102003
 ```
 
